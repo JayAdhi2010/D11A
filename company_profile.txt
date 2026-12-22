@@ -1,0 +1,15 @@
+Company Profile – Technology Division
+
+ABC Technologies is a cloud consulting company headquartered in Dallas, Texas.
+
+The company provides cloud migration and data engineering services to healthcare and financial services clients.
+
+John Smith is the Chief Technology Officer of ABC Technologies. He leads the company's cloud engineering strategy.
+
+Sarah Johnson is a Senior Data Engineer at ABC Technologies. She specializes in Python, Apache Spark, and Google Cloud Platform.
+
+ABC Technologies uses Google Cloud Platform (GCP) for its data analytics solutions. The company uses BigQuery for data warehousing and Cloud Storage for storing raw data.
+
+Sarah Johnson designed a data pipeline that transfers healthcare claims data from Cloud Storage into BigQuery using Dataflow.
+
+John Smith manages the cloud architecture team, and Sarah Johnson reports to him.
